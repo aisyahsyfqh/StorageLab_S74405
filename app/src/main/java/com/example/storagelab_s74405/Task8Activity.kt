@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.util.Log
 import android.widget.ArrayAdapter
 import androidx.appcompat.app.AppCompatActivity
+import com.example.storagelab_s74405.DbHelper
 import com.example.storagelab_s74405.databinding.ActivityTask8Binding
 
 class Task8Activity : AppCompatActivity() {

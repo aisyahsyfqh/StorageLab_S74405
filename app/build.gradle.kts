@@ -1,9 +1,11 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.ksp)
 }
 
 android {
     namespace = "com.example.storagelab_s74405"
+
     compileSdk {
         version = release(37)
     }
@@ -61,11 +63,13 @@ dependencies {
     // Task 5: DataStore
     implementation("androidx.datastore:datastore-preferences:1.3.0")
 
-    // Task 5 and Task 10: Lifecycle and Coroutines
+    // Task 5 and Task 10: Lifecycle
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.11.1")
 
     // Task 10 and Task 11: Room Database
     implementation("androidx.room:room-runtime:2.8.4")
     implementation("androidx.room:room-ktx:2.8.4")
+
+    // KSP: Room Compiler
     ksp("androidx.room:room-compiler:2.8.4")
 }

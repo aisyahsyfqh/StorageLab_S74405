@@ -1,4 +1,4 @@
-package com.example.storagelab_s74405
+package com.example.storagelab_s74405.com.example.storagelab_s74405
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

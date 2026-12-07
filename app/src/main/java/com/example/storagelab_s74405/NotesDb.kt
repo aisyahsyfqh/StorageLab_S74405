@@ -6,6 +6,7 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
+import com.example.storagelab_s74405.com.example.storagelab_s74405.Note
 
 @Database(
     entities = [Note::class],

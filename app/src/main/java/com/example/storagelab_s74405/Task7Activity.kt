@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.util.Log
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import com.example.storagelab_s74405.DbHelper
 import com.example.storagelab_s74405.databinding.ActivityTask7Binding
 
 class Task7Activity : AppCompatActivity() {

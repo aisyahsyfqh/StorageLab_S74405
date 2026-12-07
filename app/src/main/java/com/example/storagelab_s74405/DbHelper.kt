@@ -5,13 +5,6 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import android.util.Log
 
-// Student data class
-data class Student(
-    val id: Int,
-    val name: String,
-    val email: String
-)
-
 // Database Helper
 class DbHelper(ctx: Context) :
     SQLiteOpenHelper(ctx, "school.db", null, 2) {
@@ -70,9 +63,9 @@ class DbHelper(ctx: Context) :
 
                 list.add(
                     Student(
-                        cursor.getInt(iId),
-                        cursor.getString(iName),
-                        cursor.getString(iEmail)
+                        id = cursor.getInt(iId),
+                        name = cursor.getString(iName),
+                        email = cursor.getString(iEmail)
                     )
                 )
             }

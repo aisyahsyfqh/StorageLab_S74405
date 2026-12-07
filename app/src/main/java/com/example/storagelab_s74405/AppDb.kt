@@ -21,8 +21,7 @@ abstract class AppDb : RoomDatabase() {
         @Volatile
         private var INSTANCE: AppDb? = null
 
-        val MIGRATION_1_2 = object : Migration(1, 2) {
-
+        private val MIGRATION_1_2 = object : Migration(1, 2) {
             override fun migrate(db: SupportSQLiteDatabase) {
                 db.execSQL(
                     "ALTER TABLE students ADD COLUMN phone TEXT"
@@ -30,18 +29,19 @@ abstract class AppDb : RoomDatabase() {
             }
         }
 
-        fun get(ctx: Context): AppDb {
-
+        fun get(context: Context): AppDb {
             return INSTANCE ?: synchronized(this) {
 
-                INSTANCE ?: Room.databaseBuilder(
-                    ctx.applicationContext,
+                val instance = Room.databaseBuilder(
+                    context.applicationContext,
                     AppDb::class.java,
-                    "room_school.db"
+                    "school.db"
                 )
                     .addMigrations(MIGRATION_1_2)
                     .build()
-                    .also { INSTANCE = it }
+
+                INSTANCE = instance
+                instance
             }
         }
     }

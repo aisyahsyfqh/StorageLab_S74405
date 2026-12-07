@@ -8,7 +8,6 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.example.storagelab_s74405.databinding.ActivityTask10Binding
 import kotlinx.coroutines.launch
-
 class Task10Activity : AppCompatActivity() {
 
     private lateinit var b: ActivityTask10Binding
